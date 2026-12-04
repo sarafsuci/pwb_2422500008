@@ -47,6 +47,7 @@
                     <?php if ($this->session->userdata('pelanggan_login')) : ?>
                     <div class="text-end">
                         <a href="<?= base_url('profil') ?>" class="btn btn-outline-light me-2">Profil</a>
+                        <a href="<?= base_url('keranjang') ?>" class="btn btn-outline-light me-2">Keranjang</a>
                         <a href="<?= base_url('logout') ?>" class="btn btn-warning">Logout</a>
                     </div>
                     <?php else : ?>
